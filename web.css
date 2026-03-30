@@ -1,0 +1,440 @@
+body{
+    background-image: url(1.jpg); 
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: cursive;
+    margin-bottom: 25px;
+}
+
+.glass-box{
+    width: 930px;
+    height: 530px;
+    background: radial-gradient(rgba(24, 10, 10, 0.273));
+    box-shadow: 0 0 30px rgba(213, 211, 211, 0.6);
+    border-radius: 20px;
+    backdrop-filter: blur(0px);
+}
+
+.content-section{
+    width: 85%;
+    height: 400px; 
+    margin: 15px auto;
+    background: rgba(0,0,0,0.45);
+    border-radius: 15px;
+    padding: 12px;
+    color: #fff;
+    display: none;
+    overflow: auto;
+    transform-origin: all 0.3s ease;
+}
+
+.scroll-box{
+    height: 2250px; 
+    overflow-y: auto;
+    padding-right: 40px;
+}
+
+.scroll-box::-webkit-scrollbar{
+    width: 1px;
+}
+.scroll-box::-webkit-scrollbar-thumb{
+    background: #ff6b14;
+    border-radius: 1200px;
+}
+
+.pres-card {
+    background: rgba(255,255,255,0.08); 
+    border-radius: 10px;
+    padding: 0.4px;
+    margin-bottom: 0.5px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+    color: #fff;
+    line-height: 1.7;
+}
+
+.pres-card h3.pres-name {
+    color: #ff6b14;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.pres-card p.pres-title {
+    font-style: italic;
+    color: #ffd699;
+    margin-bottom: 8px;
+}
+
+.pres-card h4 {
+    color: #fff;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-size: 16px;
+    border-bottom: 1px solid #ff6b14;
+    padding-bottom: 3px;
+}
+
+.pres-card p {
+    margin-bottom: 15px;
+}
+
+.pres-card:hover{
+    background: rgba(255,255,255,0.18);
+    transform: translateX(3px);
+}
+.pres-card img{
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #ff6b14;
+    flex-shrink: 0;
+}
+
+#service .pres-card {
+    background: rgba(255,255,255,0.05); 
+}
+i{
+  position: relative;
+  margin-right: 20px;
+  color: #fff;
+  cursor: pointer;
+}
+
+i:hover{
+    color: #000;
+}
+
+nav{
+    width: 60%;
+    background-color: #ff6b14;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+nav ul li{
+   list-style: none;
+   display: inline-block;
+   margin: 0 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #fff;
+    transition: 0.2s ease;
+}
+
+nav ul li a:hover{
+    color: #000;
+}
+
+.searchbox input{
+    float: right;
+    margin: -32px 40px;
+    width: 27%;
+    height: 30px;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #fff;
+    letter-spacing: 1px;
+    font-size: 16px;
+}
+
+.searchbox ::placeholder, .searchbox input{
+    color: #fff;
+    font-size: 16px;
+    padding-bottom: 3px;
+}
+
+.searchbox input:hover{
+    border-bottom: 2px solid #ff6b14;
+}
+
+.icon{
+    float: right;
+    margin: -30px 40px;
+}
+
+.icon i{
+    font-size: 20px;
+    color: #fff;
+    transition: 0.2s ease;
+}
+
+.icon i:hover{
+    color: #ff6b14
+}
+
+.social-media{
+    float: right;
+    width: 80px;
+    height: 230px;
+    background-color: #ff6b14;
+    margin-top: 226px;
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+.icon1{
+    margin: 30px ;
+    
+}
+
+.box{
+    display: flex;
+    margin-top: 40px;
+}
+
+.login-box{
+    width: 250px;
+    height: 350px;
+    margin: 0 40px;
+    border: 5px solid #ff6b14;
+    border-radius: 5%;
+    background: radial-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3));
+    color: #fff;
+    padding: 10px 10px;
+}
+
+.login-box:hover{
+    border: 5px solid #fff;
+}
+
+.login-box h1{
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 1px;
+    color: #ff6b14;
+}
+
+.login-box input{
+    width: 90%;
+    background: transparent;
+    outline: none;
+    border: none;
+    color: #fff;
+    border-bottom: 2px solid #fff;
+    letter-spacing: 1px;
+}
+
+.login-box input:hover{
+    border-bottom: 2px solid #ff6b14;
+}
+
+.login-box ::placeholder{
+    color: #fff;
+}
+.login-box h5 a{
+    color: red;
+}
+.login-box h5 a:hover{
+    color: greenyellow;
+}
+.login-box button{
+    margin-left: 80px;
+    padding: 6px 18px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    font-family: cursive;
+    font-size: 15px;
+    transition: 0.2s ease;
+}
+.login-box button:hover{
+    color:#fff;
+    background: #ff6b14;
+}
+#contact .contact-box {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+    padding: 15px;
+}
+
+.contact-info p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    color: #fff;
+}
+
+.contact-info i {
+    color: #ff6b14;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form h3 {
+    color: #ff6b14;
+    margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #ddd;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.contact-form button {
+    width: 120px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #ff6b14;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.contact-form button:hover {
+    background: #fff;
+    color: #ff6b14;
+}
+.desc{
+   color:#fff;
+}
+.desc button:hover{
+    color:#ff6b14;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.glass-box {
+  max-width: 95%;
+  width: 930px;
+  height: auto;
+  min-height: 530px;
+  padding-bottom: 20px;
+}
+
+.content-section {
+  max-height: 60vh;
+}
+
+.scroll-box {
+  height: auto;
+  max-height: 55vh;
+  padding-right: 10px;
+}
+
+nav {
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+nav ul {
+  padding: 0;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .box {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .login-box {
+    width: 90%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .desc {
+    text-align: center;
+    padding: 20px;
+  }
+
+  .social-media {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    height: auto;
+    padding: 10px;
+    align-items: flex-start;
+  }
+
+  nav ul li {
+    display: block;
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  .searchbox input {
+    width: 70%;
+    margin: 10px auto;
+    display: block;
+    float: none;
+  }
+
+  .icon {
+    float: none;
+    text-align: center;
+    margin: 5px 0;
+  }
+
+  .glass-box {
+    border-radius: 15px;
+  }
+
+  .content-section {
+    width: 95%;
+    margin: 10px auto;
+  }
+
+  .pres-card img {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    padding: 10px;
+  }
+
+  .login-box h1 {
+    font-size: 22px;
+  }
+
+  .desc h1 {
+    font-size: 24px;
+  }
+
+  .contact-form button {
+    width: 100%;
+  }
+}

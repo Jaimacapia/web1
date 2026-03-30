@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+ <html lang="en">
+  <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Jairus</title>
+     <link rel="stylesheet" href="web.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+
+    <script>
+      function showSection(sectionId) {
+      const sections = document.querySelectorAll(".content-section");
+      const homeBox = document.querySelector(".box");
+
+      sections.forEach(sec => sec.style.display = "none");
+
+      const activeSection = document.getElementById(sectionId);
+      if (activeSection) {
+        activeSection.style.display = "block";
+      }
+
+      if (sectionId === "home") {
+        homeBox.style.display = "block";
+      } else {
+        homeBox.style.display = "none";
+      }
+     }
+    </script>
+
+    <body>
+        <div class="glass-box">
+            <nav>
+             <i class="fas fa-bars"></i>
+              <ul>
+                 <li><a href="#" onclick="showSection('home')">HOME</a></li>
+                 <li><a href="#" onclick="showSection('about')">ABOUT</a></li>
+                 <li><a href="#" onclick="showSection('service')">SERVICE</a></li>
+                 <li><a href="#" onclick="showSection('contact')">CONTACT</a></li>
+              </ul>
+
+            </nav>
+
+           <div class="searchbox">
+              <input type="search" id="searchInput" class="srch" placeholder="type to search" onkeyup="searchContent()">
+              <p class="icon"> <i class="fas fa-search" onclick="searchContent()"></i></p>
+           </div>
+
+           <div class="social-media">
+              <p class="icon1"> <i class="fab fa-facebook-square"></i></p>
+              <p class="icon1"> <i class="fab fa-instagram"></i></p>
+              <p class="icon1"> <i class="fab fa-twitter"></i></p>
+              <p class="icon1"> <i class="fab fa-linkedin"></i></p>
+           </div>
+
+            <div class="box">
+                <div class="login-box">
+                   <h1>LOGIN</h1>
+                   <h4>Email or phone no. :</h4>
+                   <input type="email" name="" placeholder="Enter email of phone no">
+                   <h4>Password :</h4>
+                   <input type="password" name="" placeholder="Enter your password">
+                   <h5><a href="#">Forgot Password</a></h5>
+                   <button type="button">LOGIN</button>
+                </div>
+
+                <div class="desc">
+                  <h1>WELCOME TO MY WEB</h1>
+                    <p>Philippine presidential timeline and biography portal with a modern, interactive interface.</p>
+
+                     <button type="button">LIKE PAGE</button>
+                      <button type="button">LEARN MORE</button>
+                       <button type="button">FOLLOW US</button>
+
+                </div>
+            </div>
+
+                <div id="about" class="content-section">
+                  <h2>Presidents of the Philippines</h2>
+
+                    <div class="scroll-box">
+
+                       <div class="pres-card">
+                       <img src="EMILIO-AGUINALDO.jpg">
+                       <p><b>Emilio Aguinaldo</b> (1899–1901) – First President of the Philippines.</p>
+                       </div>
+
+                       <div class="pres-card">
+                       <img src="Manuel_L._Quezon_Official_Malacañan_Portrait_(cropped).jpg">
+                       <p><b>Manuel L. Quezon</b> (1935–1944) – President of the Commonwealth.</p>
+                       </div>
+
+                       <div class="pres-card">
+                        <img src="250px-President_Jose_P._Laurel.jpg">
+                        <p><b>Jose P. Laurel</b> (1943–1945) – President during Japanese occupation.</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="Sergio_Omena.jpg">
+                        <p><b>Sergio Osmeña</b> (1944–1946) – Led the government after Quezon.</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="manuel-roxas-go.webp">
+                        <p><b>Manuel Roxas</b> (1946–1948) – First President of the Third Republic.</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="Elpidio_R_Quirino.jpg">
+                        <p><b>Elpidio Quirino</b> (1948–1953) – Focused on post-war recovery.</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="870px-Ramon-Magsaysay-01.jpg">
+                        <p><b>Ramon Magsaysay</b> (1953–1957) – Known as the “Champion of the Masses.”</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="250px-Carlos_P_Garcia_photo.jpg">
+                        <p><b>Carlos P. Garcia</b> (1957–1961) – Known for the Filipino First Policy.</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="250px-Diosdado_Macapagal_photo.jpg">
+                        <p><b>Diosdado Macapagal</b> (1961–1965) – Moved Independence Day to June 12.</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="250px-Ferdinand_Marcos'_official_portrait_during_his_second_term_(1969)_(cropped).jpg">
+                        <p><b>Ferdinand Marcos</b> (1965–1986) – Declared Martial Law in 1972.</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="Ph_pres_aquino.jpg">
+                        <p><b>Corazon Aquino</b> (1986–1992) – Leader of the People Power Revolution.</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="Fidel_Valdez_Ramos_Official_Photo_as_President_of_the_Philippines_(1995).jpg">
+                        <p><b>Fidel V. Ramos</b> (1992–1998) – Promoted economic reforms.</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="APPCU-2022-Laureate-Joseph-Estrada.jpg">
+                        <p><b>Joseph Estrada</b> (1998–2001) – Known for pro-poor programs.</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="250px-President_Gloria_Macapagal-Arroyo.jpg">
+                        <p><b>Gloria Macapagal Arroyo</b> (2001–2010) – Focused on economic growth.</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="Benigno__Noynoy__S._Aquino_III_portrait_(half-body_crop).jpg">
+                        <p><b>Benigno Aquino III</b> (2010–2016) – Known for anti-corruption campaign.</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="President_Rodrigo_Duterte_portrait_(cropped).jpg">
+                        <p><b>Rodrigo Duterte</b> (2016–2022) – Known for war on drugs policy.</p>
+                        </div>
+
+                       <div class="pres-card">
+                        <img src="Portrait_of_President_Ferdinand_R._Marcos,_Jr_(cropped).jpg">
+                        <p><b>Ferdinand Marcos Jr.</b> (2022–Present) – Current President of the Philippines.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="service" class="content-section">
+                    <h2>Philippine Presidents Biography</h2>
+
+                    <div class="scroll-box">
+
+                        <div class="pres-card">
+                          <h3 class="pres-name">Emilio Aguinaldo (1899–1901)</h3>
+                          <p class="pres-title">First President of the Philippine</p>
+                          <h4>Early Life</h4>
+                          <p>Aguinaldo was born in Cavite, Philippines, into a well-off family. He received formal education in local schools and became involved in the reformist and revolutionary movements against Spanish colonial rule at a young age.
+                          </p>
+                          <h4>Revolutionary Leadership</h4>
+                          <p>In 1896, he joined the Katipunan, the secret society aiming for Philippine independence. Aguinaldo quickly rose through the ranks and became a leading general in the revolution against Spain. In 1897, he was elected president of the revolutionary government in the Philippines.
+                          </p>
+                          <h4>Philippine Declaration of Independence</h4>
+                          <p>On June 12, 1898, Aguinaldo declared the independence of the Philippines from Spanish rule in Kawit, Cavite, raising the Philippine flag for the first time. He became the first President of the Philippines under the revolutionary government.
+                          </p>
+                          <h4>Philippine-American War</h4>
+                          <p>After Spain ceded the Philippines to the United States in 1898, tensions led to the Philippine-American War. Aguinaldo led Filipino forces against the Americans but was captured in 1901, marking the end of large-scale Filipino resistance.
+                          </p>
+                          <h4>Later Life</h4>
+                          <p>After his release, Aguinaldo retired from politics for several years but later became involved in public affairs and civic organizations. During World War II, he supported the Japanese occupation, which was controversial. In his later years, he received recognition for his role in the fight for Philippine independence.
+                          </p>
+                          <h4>Death and Legacy</h4>
+                          <p>Aguinaldo died on February 6, 1964, at the age of 94. He is remembered as one of the foremost heroes of Philippine independence and a symbol of Filipino nationalism.</p>
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Manuel L. Quezon</h3>
+                         <h4>Early Life</h4>
+                         <p>Quezon was born in Baler, which was then part of the province of Tayabas (now Aurora). He studied law at the University of Santo Tomas and later at the Colegio de San Juan de Letran.
+                         </p>
+                         <h4>Political Career</h4>
+                         <p>Quezon began his political career as a member of the Philippine Assembly and later served as Resident Commissioner to the United States, representing the Philippines in Congress. He was an advocate for Philippine independence from the United States.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>In 1935, Quezon was elected the first President of the Commonwealth of the Philippines. During his administration, he focused on preparing the country for full independence, reorganizing the government, and promoting social justice. He also championed the development of a national language.</p>
+                         <h4>World War II and Later Life</h4>
+                         <p>During the Japanese invasion in 1941, Quezon and his government fled to the United States, where he continued to lead the Philippine government-in-exile. He suffered from tuberculosis and passed away on August 1, 1944, in Saranac Lake, New York.
+                         </p>
+                         <h4>Legacy</h4>
+                         <p>Quezon is remembered for his leadership in laying the foundations for an independent Philippines, advocating for social reforms, and promoting Filipino identity. Quezon City, the largest city in the Philippines, is named in his honor.</p>
+                        </div>
+
+                        <div class="pres-card"> 
+                         <h3 class="pres-name">Jose P. Laurel</h3>
+                         <h4>Early Life</h4>
+                         <p>Laurel was born in Tanauan, Batangas. He was a brilliant student, graduating with a law degree from the University of the Philippines and later studying in Japan. He became a lawyer and then a respected judge, eventually serving as an Associate Justice of the Supreme Court of the Philippines.
+                         </p>
+                         <h4>Political Career</h4>
+                         <p>Before becoming president, Laurel held various government positions, including senator and cabinet member. He was known for his legal expertise and nationalism.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>During World War II, when Japan occupied the Philippines, Laurel was installed as president of the Japanese-sponsored government in 1943. His presidency was controversial, as it was under occupation, but he tried to protect Filipino interests and reduce Japanese exploitation.
+                         </p>
+                         <h4>Later Life</h4>
+                         <p>After the war, Laurel was arrested by the Americans for collaboration but was never convicted. He later returned to politics and was elected to the Senate. He continued to influence Philippine politics until his death in 1959.
+                         </p>
+                         <h4>Legacy</h4>
+                         <p>Laurel is remembered as a skilled lawyer and politician, though his wartime presidency remains a complex and debated part of Philippine history. His family has remained influential in Philippine politics.</p>
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Sergio Osmeña</h3> 
+                         <h4>Early Life</h4>
+                         <p>Osmeña was born in Cebu City, Cebu. He studied law at the University of Santo Tomas and became a lawyer. He began his political career at a young age, serving in local government and eventually being elected to the Philippine Assembly.
+                         </p>
+                         <h4>Political Career</h4>
+                         <p>Osmeña served in many government positions, including Speaker of the House and Vice President under Manuel L. Quezon. He was known for his honesty, dedication, and leadership abilities.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>After Quezon’s death in 1944, Osmeña assumed the presidency during World War II. He helped lead the Philippines through the final stages of the war and worked on rebuilding the country after the Japanese occupation.
+                         </p>
+                         <h4>Later Life</h4>
+                         <p>After serving as president, Osmeña ran for reelection in 1946 but lost to Manuel Roxas. He retired from politics but continued to be respected as a statesman until his death in 1961.
+                         </p>
+                         <h4>Legacy</h4>
+                         <p>Osmeña is remembered as a steady and honest leader who guided the Philippines through a difficult wartime period and contributed to the country’s post-war recovery.</p>
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Manuel Roxas</h3>
+                         <h4>Early Life</h4>
+                         <p>Roxas was born in Capiz (now Roxas City), Philippines. He studied law at the University of the Philippines and became a lawyer. Early in his career, he was active in politics, serving as a legislator and later as Senate President.
+                         </p>
+                         <h4>Political Career</h4>
+                         <p>Roxas played a significant role during the Commonwealth period and World War II. He served as the last President of the Commonwealth and then became the first president of the independent Republic of the Philippines in 1946.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>During his presidency, Roxas focused on rebuilding the Philippines after World War II. His administration dealt with economic recovery, rehabilitation of war-torn areas, and establishing relations with the United States.
+                         </p>
+                         <h4>Death</h4>
+                         <p>Roxas’ presidency was cut short when he died of a heart attack on April 15, 1948, at the age of 56.
+                         </p>
+                         <h4>Legacy</h4>
+                         <p>Roxas is remembered for leading the Philippines into independence and for efforts to rebuild the country after the war. Roxas City in Capiz and several public landmarks are named in his honor.</p>
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Elpidio Quirino</h3>
+                         <h4>Early Life</h4>
+                         <p>Quirino was born in Vigan, Ilocos Sur. He studied law at the University of the Philippines and became a lawyer. Early in his career, he served in local government and later held positions in the national government, including Congressman and Secretary of Finance.
+                         </p>
+                         <h4>Political Career</h4>
+                         <p>Quirino was Vice President under Manuel Roxas. After Roxas’ death in 1948, Quirino assumed the presidency.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>As president, Quirino focused on post-war reconstruction, economic recovery, and social reforms. His administration worked on rebuilding infrastructure, improving education, and addressing rural poverty. He also strengthened foreign relations, particularly with the United States.
+                         </p>
+                         <h4>Later Life and Death</h4>
+                         <p>Quirino ran for reelection in 1953 but was defeated by Ramon Magsaysay. He retired from politics and died in 1956.</p>
+                         <h4>Legacy</h4>
+                         <p>Quirino is remembered as a dedicated leader who helped rebuild the Philippines after World War II and for his efforts to improve governance and social welfare. </p>
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Ramon Magsaysay</h3>
+                         <h4>Early Life</h4>
+                         <p>Magsaysay was born in Iba, Zambales. He studied engineering but later joined the military, where he became a respected officer. During World War II, he fought against the Japanese occupation and became a recognized hero.
+                         </p>
+                         <h4>Political Career</h4>
+                         <p>After the war, Magsaysay entered politics and served as Secretary of National Defense. He became known for his strong stance against corruption and the communist Hukbalahap movement.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>In 1953, Magsaysay was elected president. His administration focused on social justice, land reform, rural development, and improving the lives of ordinary Filipinos. He was famous for his humility, accessibility, and close connection with the people.
+                         </p>
+                         <h4>Death</h4>
+                         <p>Magsaysay died in a plane crash on March 17, 1957, while still in office. His sudden death shocked the nation and led to widespread mourning.
+                         </p>
+                         <h4>Legacy</h4>
+                         <p>Magsaysay is remembered as a president who genuinely cared for the common people, fought corruption, and strengthened democracy in the Philippines. He is often called the “Champion of the Masses.”
+                         </p>
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Carlos P. Garcia</h3> 
+                         <h4>Early Life</h4>      
+                         <p>Garcia was born in Talibon, Bohol. He studied law at the University of the Philippines and became a lawyer. He started his political career as a local official in Bohol and later served in the House of Representatives and the Senate.
+                         </p>
+                         <h4>Political Career</h4>
+                         <p>Before becoming president, Garcia was Vice President under Ramon Magsaysay. He also served as Secretary of Foreign Affairs.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>Garcia assumed the presidency after Magsaysay’s death in 1957. His administration emphasized economic nationalism, promoting Filipino businesses over foreign interests. He also supported cultural development and strengthening Philippine sovereignty.
+                         </p>
+                         <h4>Later Life</h4>
+                         <p>After his presidency, Garcia continued to be active in politics and public service until his death in 1971.
+                         </p>
+                         <h4>Legacy</h4>
+                         <p>Garcia is remembered for his “Filipino First” policy, which encouraged national pride in business and culture, and for his calm, principled leadership during his term.
+                         </p>
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Diosdado Macapagal</h3> 
+                         <h4>Early Life</h4>
+                         <p>Macapagal was born in Lubao, Pampanga. He studied law at the University of the Philippines and became a lawyer. Early in his career, he served as a prosecutor and later as a member of the House of Representatives and Senate.
+                         </p>
+                         <h4>Political Career</h4>
+                         <p>Macapagal served as Vice President under Carlos P. Garcia. He became president in 1961 after winning the election, promising reforms and better governance.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>During his administration, Macapagal focused on liberalizing the economy, controlling corruption, and reforming land ownership through the Agricultural Land Reform Code, which aimed to give farmers ownership of the land they tilled. He also moved the country’s Independence Day from July 4 to June 12 to honor the 1898 declaration of independence from Spain.
+                         </p>
+                         <h4>Later Life</h4>
+                         <p>After losing the 1965 election to Ferdinand Marcos, Macapagal remained active in politics and public life. His daughter, Gloria Macapagal-Arroyo, later became President of the Philippines. He passed away in 1997.
+                         </p>
+                         <h4>Legacy</h4>
+                         <p>Macapagal is remembered for his economic and land reform initiatives, anti-corruption stance, and for reinforcing Filipino national identity.</p>
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Ferdinand Marcos</h3> 
+                         <h4>Early Life</h4>
+                         <p>Marcos was born in Sarrat, Ilocos Norte. He studied law at the University of the Philippines and became a lawyer, later entering politics. He also claimed to have served in the military during World War II, though some of these claims have been disputed.
+                         </p>
+                         <h4>Political Career</h4>
+                         <p>Marcos served as a Congressman and then Senator before running for president. He won the 1965 election and was reelected in 1969.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>Marcos initially promoted infrastructure development and modernization programs, but his administration became increasingly authoritarian. In 1972, he declared Martial Law, citing threats from communist and rebel movements. During this period, civil liberties were suspended, the press was censored, and political opponents were imprisoned. He ruled until 1986, when he was ousted by the People Power Revolution.
+                         </p>
+                         <h4>Later Life</h4>
+                         <p>After his removal from power, Marcos went into exile in Hawaii, where he died in 1989.
+                         </p>
+                         <h4>Legacy</h4>
+                        <p>Marcos’ rule is controversial: he is remembered for economic projects and infrastructure development but also for human rights abuses, corruption, and authoritarianism. His family remains influential in Philippine politics.</p>
+                        </div>
+                   
+                        <div class="pres-card">
+                         <h3 class="pres-name">Corazon Aquino</h3> 
+                         <h4>Early Life</h4>
+                         <p>Cory Aquino was born in Tarlac City, Tarlac, into a wealthy and influential family. She married Benigno “Ninoy” Aquino Jr., a prominent senator and opposition leader. After her husband’s assassination in 1983, she became a symbol of opposition to the Marcos regime.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>Cory Aquino led the country after the People Power Revolution in February 1986, which peacefully ousted Marcos. Her administration focused on restoring democratic institutions, promoting human rights, and stabilizing the economy. She also oversaw the drafting of a new constitution in 1987.
+                         </p>
+                         <h4>later Life</h4>
+                         <p>After her presidency, Aquino remained active in social causes and continued to be a symbol of democracy in the Philippines. She passed away in 2009 after battling cancer.
+                         </p>
+                         <h4>Legacy</h4>
+                         <p>Cory Aquino is remembered as the “Mother of Philippine Democracy” for leading the peaceful revolution that ended dictatorship and for promoting freedom, transparency, and democratic governance.
+                         </p> 
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Fidel V. Ramos</h3> 
+                         <h4>Early Life</h4>
+                         <p>Ramos was born in Lingayen, Pangasinan. He studied engineering and later joined the Philippine military, rising to the rank of general. He was a key figure in the 1986 People Power Revolution that helped oust Ferdinand Marcos.
+                         </p>
+                         <h4>Political Career</h4>
+                         <p>Before his presidency, Ramos served as Chief of the Philippine Constabulary, Vice Chief of Staff of the Armed Forces, and Secretary of National Defense.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>Elected in 1992, Ramos focused on political stability, economic reforms, and national unity. His administration is credited with economic growth, attracting foreign investment, and pursuing peace talks with rebel groups. He also promoted “Philippines 2000,” a program aimed at modernizing the country.
+                         </p>
+                         <h4>Later Life</h4>
+                         <p>After his presidency, Ramos remained active in public life as an elder statesman and advocate for good governance until his death in 2022.
+                         </p>
+                         <h4>Legacy</h4>
+                         <p>Ramos is remembered as a disciplined and pragmatic leader who helped the Philippines achieve political stability and economic progress in the 1990s.</p>
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Joseph Estrada</h3>
+                         <h4>Early Life</h4>
+                         <p>Estrada was born in Tondo, Manila. He became a famous film actor before entering politics, earning widespread popularity among ordinary Filipinos.
+                         </p>
+                         <h4>Political Career</h4>
+                         <p>Before becoming president, Estrada served as Mayor of San Juan, Vice President of the Philippines (1992–1998), and a senator. His popularity as an actor helped him connect with the masses.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>Estrada was elected president in 1998. His administration focused on poverty alleviation and pro-poor programs, but it was marred by allegations of corruption. In 2001, he was impeached and removed from office after massive protests known as EDSA II.
+                         </p>
+                         <h4>Legacy</h4>
+                         <p>Estrada is remembered as a leader with strong support from the poor, though his presidency is also associated with corruption scandals and political controversy.</p>
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Gloria Macapagal Arroyo</h3>
+                         <h4>Early Life</h4>
+                         <p>Arroyo was born in San Juan, Metro Manila. She studied economics and later earned a doctorate in the field. She was active in government service before entering politics.
+                         </p>
+                         <h4>Political Career</h4>
+                         <p>Arroyo served as a senator, Vice President under Joseph Estrada, and Secretary of Social Welfare and Development. She became president after Estrada was ousted in 2001.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>During her administration, Arroyo focused on economic growth, infrastructure projects, and anti-poverty programs. Her presidency was marked by political challenges, allegations of corruption, and several coup attempts, but she completed two full terms.
+                         </p>
+                         <h4>Later Life</h4>
+                         <p>After leaving office, Arroyo continued to be involved in politics, serving as a member of the House of Representatives.
+                         </p>
+                         <h4>Legacy</h4>
+                         <p>Arroyo is remembered for economic reforms and efforts to stabilize the government, though her tenure was controversial due to allegations of corruption and political disputes.</p>
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Benigno Aquino III</h3>
+                         <h4>Early Life</h4>
+                         <p>Aquino was born in Manila and studied economics and management before entering politics. He was first elected as a member of the House of Representatives and later became a senator.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>Aquino was elected president in 2010. His administration focused on anti-corruption, good governance, economic growth, and social programs. He is credited with improving the country’s credit rating, managing the 2012 Typhoon Bopha disaster response, and pursuing the territorial dispute in the South China Sea through international arbitration.
+                         </p>
+                         <h4>Later Life and Death</h4>
+                         <p>After his presidency, Aquino remained active in civic causes. He passed away in 2021 due to health complications.
+                         </p>
+                         <h4>Legacy</h4>
+                         <p>Aquino is remembered for promoting transparency, accountability, and economic growth, as well as for his role in continuing his family’s legacy of public service and democracy.</p>
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Rodrigo Duterte</h3> 
+                         <h4>Early Life</h4>
+                         <p>Duterte was born in Maasin, Leyte, and later moved to Davao City. He studied political science and law, eventually becoming a lawyer. Before his presidency, he served as Mayor of Davao City for over two decades, gaining a reputation for strong law enforcement and public order programs.
+                         </p>
+                         <h4>Presidency</h4>
+                         <p>Duterte was elected president in 2016. His administration focused on a nationwide war on illegal drugs, crime reduction, infrastructure development, and foreign policy shifts, including closer ties with China and a more independent stance from the United States. His policies, especially the anti-drug campaign, were controversial and drew both local and international criticism.
+                         </p>
+                         <h4>Later Life</h4>
+                         <p>Duterte’s term ended in 2022. He remains active in politics and public life, with significant influence through allies in government and his political party.
+                         </p>
+                         <h4>Legacy</h4>
+                         <p>Duterte is remembered as a decisive, populist leader with strong public support among many Filipinos, but his presidency is also marked by human rights concerns and international scrutiny over his drug war policies.</p>
+                        </div>
+
+                        <div class="pres-card">
+                         <h3 class="pres-name">Ferdinand Marcos Jr.</h3> 
+                         <h4>Early Life and Career</h4>
+                         <p>Marcos Jr. was born in Batac, Ilocos Norte, and grew up in a prominent political family. He completed his early education in the Philippines and later studied abroad, earning a diploma from Oxford University. Before entering national leadership, he served in various political roles including vice governor and governor of Ilocos Norte, member of the House of Representatives, and Philippine senator.
+                         </p>
+                         <h4>Rise to the Presidency</h4>
+                         <p>After an unsuccessful bid for vice president in 2016, Marcos ran for president in the 2022 election, advocating national unity, economic recovery, and addressing poverty and inflation. He won by a large margin, receiving the highest number of votes in a Philippine presidential election since 1981.
+                         </p>
+                         <h4>Presidency (2022–Present)</h4>
+                         <p>Marcos was inaugurated on June 30, 2022, and leads the government with Vice President Sara Duterte. His administration has focused on economic recovery from the COVID‑19 pandemic, infrastructure development, stronger foreign relations — including closer ties with the United States — and efforts to boost investment and national development.
+                         </p>
+                         <h4>Legacy and Controversy</h4>
+                        <p>His rise to the presidency marks a significant political comeback for the Marcos family decades after his father was ousted from power. Marcos Jr.’s tenure is noted for economic and diplomatic initiatives, though it continues to attract debate and scrutiny over issues related to governance, historical memory, and national priorities.</p>
+                        </div>
+                    </div>
+                </div>
+
+               <div id="contact" class="content-section">
+                    <h2>Contact Me</h2>
+
+                      <div class="contact-box">
+                         <div class="contact-info">
+                         <p><i class="fas fa-envelope"></i> Email: jrusmcpia@gmail.com</p>
+                         <p><i class="fas fa-phone"></i> Phone: +63 936 0711 745</p>
+                         <p><i class="fas fa-map-marker-alt"></i> Location: Nag-iba 2, Calapan City, Oriental Mindoro</p>
+                       </div>
+
+                       <div class="contact-form">
+                        <h3>Send a Message</h3>
+                         <input type="text" placeholder="Your Name">
+                         <input type="email" placeholder="Your Email">
+                         <textarea placeholder="Your Message"></textarea>
+                          <button type="button">Send</button>
+                       </div>
+                      </div>
+               </div>
+        </div>
+    </body>
+</html>
